@@ -1,0 +1,10 @@
+{
+  "name": "BloomTime",
+  "short_name": "BloomTime",
+  "description": "Visual Study & Task Organizer - where time grows, not runs away",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ee",
+  "theme_color": "#5f9e7e",
+  "icons": []
+}
